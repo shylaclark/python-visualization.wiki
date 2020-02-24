@@ -15,9 +15,12 @@ $ t
 $ tms		// this starts the server http://127.0.0.1:8000
 ```
 
+#### Access client
+http://127.0.0.1:8000
+
 #### Login
-user: admin
-password: pass
+- User: admin
+- Password: pass
 
 ```
 $ t
