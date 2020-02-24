@@ -1,6 +1,8 @@
 #### Install
-`$ curl https://raw.githubusercontent.com/tethysplatform/tethys/release/scripts/install_tethys.sh -o ./install_tethys.sh`
-`$ bash install_tethys.sh -b release`
+```
+$ curl https://raw.githubusercontent.com/tethysplatform/tethys/release/scripts/install_tethys.sh -o ./install_tethys.sh
+$ bash install_tethys.sh -b release
+```
 
 #### Configure
 `. ~/.bash_profile`
@@ -29,9 +31,24 @@ $ tstart
 `.tethys/tethys-dev/psql/logfile`
 
 ## Troubleshooting
+I have another instance of PostgreSQL running on my machine ($ brew services) listening to port 5432 for Metalnx.
 
+I needed to update the /Users/me/.tethys/tethys-dev/psql/data/:
+```
+#------------------------------------------------------------------------------
+# CONNECTIONS AND AUTHENTICATION
+#------------------------------------------------------------------------------
 
+# - Connection Settings -
 
+#listen_addresses = 'localhost'		# what IP address(es) to listen on;
+					# comma-separated list of addresses;
+					# defaults to 'localhost'; use '*' for all
+					# (change requires restart)
+port = 5436				# (change requires restart)
+``
+Then I needed to restart my Tethys database:
+`pg_ctl -D '/Users/me/.tethys/tethys-dev/psql/data' -l logfile restart`
 
 ## Resources
 - https://github.com/tethysplatform/tethys
