@@ -1,5 +1,7 @@
 ## Getting Started
 
+These steps are based on the docs.tethysplatform.org [Developer Installation](http://docs.tethysplatform.org/en/stable/installation/developer_installation.html#developer-installation) documentation.
+
 #### Install
 ```
 $ curl https://raw.githubusercontent.com/tethysplatform/tethys/release/scripts/install_tethys.sh -o ./install_tethys.sh
@@ -7,7 +9,9 @@ $ bash install_tethys.sh -b release
 ```
 
 #### Configure
-`$ . ~/.bash_profile`
+```
+$ . ~/.bash_profile
+```
 
 #### Start server
 ```
@@ -66,10 +70,13 @@ I needed to update the /Users/me/.tethys/tethys-dev/psql/data/:
 					# defaults to 'localhost'; use '*' for all
 					# (change requires restart)
 port = 5436				# (change requires restart)
-``
+```
 Then I needed to restart my Tethys database:
-`pg_ctl -D '/Users/me/.tethys/tethys-dev/psql/data' -l logfile restart`
+```
+pg_ctl -D '/Users/me/.tethys/tethys-dev/psql/data' -l logfile restart
+```
 
 ## Resources
+- http://docs.tethysplatform.org/en/stable/installation/developer_installation.html#developer-installation
 - https://github.com/tethysplatform/tethys
 - http://www.tethysplatform.org/
