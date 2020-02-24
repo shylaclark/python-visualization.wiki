@@ -2,17 +2,17 @@
 `$ bash install_tethys.sh -b release`
 
 #### Configure
-. ~/.bash_profile
+`. ~/.bash_profile`
 
 #### Start server
 ```
-t
-tms		// this starts the server http://127.0.0.1:8000
+$ t
+$ tms		// this starts the server http://127.0.0.1:8000
 ```
 
 ```
-t
-tstart
+$ t
+$ tstart
 ```
 
 #### Home directory
