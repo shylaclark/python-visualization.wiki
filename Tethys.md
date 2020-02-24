@@ -7,12 +7,12 @@ $ bash install_tethys.sh -b release
 ```
 
 #### Configure
-`. ~/.bash_profile`
+`$ . ~/.bash_profile`
 
 #### Start server
 ```
 $ t
-$ tms		// this starts the server http://127.0.0.1:8000
+$ tethys manage start
 ```
 
 #### Access client
@@ -22,6 +22,15 @@ http://127.0.0.1:8000
 - User: admin
 - Password: pass
 
+
+## How to Startup Again
+
+When you start up a new terminal, there are three steps to get the Tethys development server running again:
+1. Activate the Tethys conda environment
+2. Start the Tethys database server
+3. Start the Tethys development server
+
+Using the supplied aliases, starting the Tethys development server from a fresh terminal can be done with the following two commands:
 ```
 $ t
 $ tstart
