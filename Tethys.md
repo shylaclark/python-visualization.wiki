@@ -1,3 +1,5 @@
+## Getting Started
+
 #### Install
 ```
 $ curl https://raw.githubusercontent.com/tethysplatform/tethys/release/scripts/install_tethys.sh -o ./install_tethys.sh
@@ -13,10 +15,16 @@ $ t
 $ tms		// this starts the server http://127.0.0.1:8000
 ```
 
+#### Login
+user: admin
+password: pass
+
 ```
 $ t
 $ tstart
 ```
+
+## Important Paths
 
 #### Home directory
 ```
