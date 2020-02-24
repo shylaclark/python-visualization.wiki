@@ -33,3 +33,5 @@ $ tstart
 
 
 ## Resources
+- https://github.com/tethysplatform/tethys
+- http://www.tethysplatform.org/
