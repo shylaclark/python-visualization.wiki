@@ -1,4 +1,5 @@
 #### Install
+`$ curl https://raw.githubusercontent.com/tethysplatform/tethys/release/scripts/install_tethys.sh -o ./install_tethys.sh`
 `$ bash install_tethys.sh -b release`
 
 #### Configure
