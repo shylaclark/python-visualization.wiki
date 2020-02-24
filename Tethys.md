@@ -5,7 +5,7 @@ These steps are based on the docs.tethysplatform.org [Developer Installation](ht
 #### Install
 ```
 $ curl https://raw.githubusercontent.com/tethysplatform/tethys/release/scripts/install_tethys.sh -o ./install_tethys.sh
-$ bash install_tethys.sh -b release
+$ bash install_tethys.sh -b release -t ~/Documents/Projects/python-visualization/.tethys/${CONDA_ENV_NAME}
 ```
 
 #### Configure
@@ -42,9 +42,11 @@ $ tstart
 
 ## Important Paths
 
-#### Home directory
+#### Project root
+Note: The .tethys project root directory is hidden.
+
 ```
-~/.tethys/
+.tethys/
     miniconda.sh		
     portal_config.yml
     psql			
@@ -53,6 +55,12 @@ $ tstart
 
 #### Log
 `.tethys/tethys-dev/psql/logfile`
+
+## Remove Tethys
+```
+$ rm -rf /path/to/.tethys
+$ rm -rf /Users/me/miniconda/envs/tethys-dev
+```
 
 ## Troubleshooting
 I have another instance of PostgreSQL running on my machine ($ brew services) listening to port 5432 for Metalnx.
