@@ -12,6 +12,7 @@ $ bash install_tethys.sh -b release -t ~/Documents/Projects/python-visualization
 ```
 $ git submodule add -b release git@github.com:tethysplatform/tethys.git tethys
 $ bash scripts/install_tethys.sh
+$ git submodule init
 ```
 #### Configure
 ```
