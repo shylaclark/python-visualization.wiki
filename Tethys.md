@@ -8,6 +8,10 @@ $ curl https://raw.githubusercontent.com/tethysplatform/tethys/release/scripts/i
 $ bash install_tethys.sh -b release -t ~/Documents/Projects/python-visualization/.tethys/${CONDA_ENV_NAME}
 ```
 
+#### Or Install as Submodule
+```
+$ git submodule add -b release git@github.com:tethysplatform/tethys.git
+```
 #### Configure
 ```
 $ . ~/.bash_profile
