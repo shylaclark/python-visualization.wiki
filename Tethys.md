@@ -91,7 +91,7 @@ pg_ctl -D '/Users/me/.tethys/tethys-dev/psql/data' -l logfile restart
 ```
 
 ## Resources
-- http://docs.tethysplatform.org/en/stable/installation/developer_installation.html#developer-installation
 - https://github.com/tethysplatform/tethys
 - http://www.tethysplatform.org/
+- http://docs.tethysplatform.org/en/stable/installation/developer_installation.html#developer-installation
 - https://www.vogella.com/tutorials/GitSubmodules/article.html
