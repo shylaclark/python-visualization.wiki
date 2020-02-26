@@ -1,5 +1,11 @@
 ## Getting Started
 
+#### Install
+```
+$ conda install bokeh
+```
+
+
 ## Resources
 - https://bokeh.org
 - https://github.com/bokeh/bokeh
